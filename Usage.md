@@ -1,5 +1,3 @@
-## Usage
-
 ### How to add commands
 So you want to add custom commands to OmniShell? Don't worry, this is something I kept in mind the entire time while developing OmniShell, making sure to keep it **quick** and **simple**!
 
